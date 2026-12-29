@@ -2,34 +2,30 @@
 
 # DBMS
 
-**A space for Database Management Systems coursework, lab work and notes.**
+**A place for my Database Management Systems coursework (empty for now)**
+
+[![Follow @datrisaladi](https://img.shields.io/badge/Follow-@datrisaladi-181717?style=for-the-badge&logo=github)](https://github.com/datrisaladi)
+[![Star this repo](https://img.shields.io/badge/Star-this%20repo-e3b341?style=for-the-badge&logo=github)](https://github.com/datrisaladi/DBMS)
 
 </div>
 
----
+## Overview
 
-## About
+This repository is set aside for Database Management Systems (DBMS) lab work and notes from my B.Tech course.
 
-This repository is set up to collect Database Management Systems (DBMS) material from my B.Tech coursework. It does not contain any lab files or notes yet; content will be added here as it is completed.
+> **Bottom line:** there are no lab files or notes here yet, only this README.
 
-## Getting started
+## Project structure
 
-```bash
-git clone https://github.com/datrisaladi/DBMS.git
 ```
-
-## Contributing
-
-Suggestions and corrections are welcome. Fork the repository, create a branch, commit your changes and open a pull request.
-
-## License
-
-No license has been chosen yet.
+DBMS/
+└── README.md
+```
 
 ## Author
 
-**Datri Saranya Saladi** - B.Tech CSE (AI/ML), VIT-AP
+**Datri Saranya Saladi** ([@datrisaladi](https://github.com/datrisaladi)), [datri.dev](https://datri.dev)
 
-- GitHub: [@datrisaladi](https://github.com/datrisaladi)
-- Portfolio: [datri.dev](https://datri.dev)
-- LinkedIn: [datri](https://www.linkedin.com/in/datri/)
+## License
+
+No license chosen yet. Please ask before reusing it.
